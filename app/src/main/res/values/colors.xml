@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#0B0B0D</color>
+    <color name="dark_card">#16161A</color>
+    <color name="yellow">#FFD400</color>
+    <color name="yellow_dim">#B89600</color>
+    <color name="white">#FFFFFF</color>
+</resources>

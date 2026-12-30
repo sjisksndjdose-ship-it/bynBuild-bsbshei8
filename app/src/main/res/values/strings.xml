@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Roman Welcome</string>
+    <string name="welcome_title">أهلاً بك 👋</string>
+    <string name="welcome_subtitle">هذا تطبيق تجريبي لاختبار بناء APK عبر GitHub Actions بثيم أصفر وأسود.</string>
+    <string name="btn_continue">متابعة</string>
+    <string name="btn_status">حالة البناء: جاهز ✅</string>
+</resources>
